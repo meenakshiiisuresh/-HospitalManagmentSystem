@@ -1,40 +1,27 @@
-🏥 MEDICARE HOSPITAL MANAGEMENT SYSTEM
-======================================
+# Hospital Management System
 
-QUICK START
------------
-1. Install dependencies:
-   pip install -r requirements.txt
+## Project Description
 
-2. Run the server:
-   python app.py
+The Hospital Management System is a web-based application designed
+to simplify hospital-related administrative activities.
 
-3. Open browser:
-   http://127.0.0.1:5000
+## Features
 
-4. Login:
-   Username: admin
-   Password: admin123
+* Patient management
+* Appointment management
+* Dashboard
+* Hospital settings
+* Automated testing
 
-FILES
------
-- app.py          : Flask server (run this)
-- index.html      : Login page
-- dashboard.html  : Dashboard with stats
-- patients.html   : Patient management (CRUD + search)
-- appointments.html: Appointment scheduling
-- settings.html   : Profile & notification settings
-- requirements.txt: Python dependencies
-- README.txt      : This file
+## Technologies
 
-SELENIUM TESTING
-----------------
-Use http://127.0.0.1:5000 as your base URL.
+* Python
+* Flask
+* HTML
+* Git
+* Docker
 
-Example:
-    driver.get("http://127.0.0.1:5000")
-    driver.find_element(By.ID, "username").send_keys("admin")
-    driver.find_element(By.ID, "password").send_keys("admin123")
-    driver.find_element(By.ID, "loginBtn").click()
+## Running the Application
 
-IMPORTANT: Make sure the Flask server is running BEFORE you run Selenium tests.
+python app.py
+
